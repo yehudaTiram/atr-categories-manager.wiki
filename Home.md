@@ -8,7 +8,7 @@ The treeview uses jsTree - v3.3.5 https://www.jstree.com/ with client side searc
 
 You should use it in a private/protected post if you want to use it only for admins.
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/v5b9HTiFcp8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
+[Demo video here](https://youtu.be/v5b9HTiFcp8)
 
 # Usage:
 
