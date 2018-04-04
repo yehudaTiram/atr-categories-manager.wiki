@@ -6,7 +6,7 @@ Welcome to the atr-categories-manager wiki!
 
 [atr_cm_tree taxonomy_t="TAXONOMY_NAME" post_type_t=POST_TYPE uncollapse_all=TRUE]
 
-#Examples:
+##Examples:
 
 ###Display Woocommerce products categories:
 [atr_cm_tree taxonomy_t="product_cat" post_type_t=product uncollapse_all=true]
